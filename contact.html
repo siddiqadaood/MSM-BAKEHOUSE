@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSM BAKEHOUSE | Contact & Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html" class="active">Contact & Order</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h1 class="page-title">Contact & Order</h1>
+
+        <div class="contact-wrapper">
+            <div class="info-box">
+                <h2>MSM BAKEHOUSE</h2>
+                <p>Address: 12 Sweet Street</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Email: hello@msmbakehouse.com</p>
+                <p>Hours: Mon - Sat, 9 AM - 8 PM</p>
+                <img src="images/bakery.jpeg" alt="MSM Bakehouse">
+            </div>
+
+            <div class="form-box">
+                <h2>Place an Order</h2>
+                <form action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="item">Choose Item</label>
+                    <select id="item" name="item">
+                        <option value="cake">Berry Layer Cake (PKR 700)</option>
+                        <option value="cupcake">Raspberry Cupcake (PKR 650)</option>
+                        <option value="tart">Berry Tart (PKR 400)</option>
+                    </select>
+
+                    <label for="date">Date Needed</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+
+                    <button type="submit" class="btn">Send Order</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>MSM BAKEHOUSE</p>
+    </footer>
+</body>
+</html>
